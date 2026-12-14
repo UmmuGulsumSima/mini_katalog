@@ -10,7 +10,7 @@ import '../widgets/product_card.dart';
 import '../widgets/search_field.dart';
 
 /// Ana sayfa:
-/// başlık + arama + banner + kategori filtresi + GridView ürün listesi.
+/// başlık + arama + kategori filtresi + GridView ürün listesi.
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
 
@@ -173,9 +173,23 @@ class _HomeScreenState extends State<HomeScreen> {
                     else
                       SliverPadding(
                         padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
-                        sliver: SliverGrid(
-                          delegate: SliverChildBuilderDelegate(
-                            (context, index) {
+                        sliver: SliverToBoxAdapter(
+                          // GridView ile kart tabanlı ürün listesi.
+                          // Sayfanın tamamı tek parça kaysın diye GridView'in
+                          // kendi kaydırması kapatıldı (shrinkWrap + NeverScrollable).
+                          child: GridView.builder(
+                            primary: false,
+                            shrinkWrap: true,
+                            physics: const NeverScrollableScrollPhysics(),
+                            itemCount: filtered.length,
+                            gridDelegate:
+                                const SliverGridDelegateWithFixedCrossAxisCount(
+                              crossAxisCount: 2,
+                              mainAxisSpacing: 16,
+                              crossAxisSpacing: 12,
+                              childAspectRatio: 0.62,
+                            ),
+                            itemBuilder: (context, index) {
                               final product = filtered[index];
                               return ProductCard(
                                 product: product,
@@ -183,14 +197,6 @@ class _HomeScreenState extends State<HomeScreen> {
                                 onAddToCart: () => _addToCart(product),
                               );
                             },
-                            childCount: filtered.length,
-                          ),
-                          gridDelegate:
-                              const SliverGridDelegateWithFixedCrossAxisCount(
-                            crossAxisCount: 2,
-                            mainAxisSpacing: 16,
-                            crossAxisSpacing: 12,
-                            childAspectRatio: 0.62,
                           ),
                         ),
                       ),

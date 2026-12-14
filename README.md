@@ -20,7 +20,7 @@ Uygulama üç ana ekrandan oluşur:
 
 - **Flutter:** 3.38.5 (stable)
 - **Dart:** 3.10.4
-- Desteklenen minimum Dart SDK: `>=3.4.0 <4.0.0`
+- Desteklenen minimum sürüm: Dart `>=3.6.0` (Flutter 3.27 ve üzeri)
 - Ek paket: **yok** (yalnızca `material.dart` ve Flutter SDK'sı)
 
 ## Çalıştırma Adımları
@@ -60,7 +60,7 @@ flutter test
 mini_katalog/
 ├── assets/
 │   ├── data/products.json        # JSON veri kaynağı (API simülasyonu)
-│   └── images/                   # banner.png, placeholder.png (yerel görseller)
+│   └── images/                   # placeholder.png, banner.png (yerel yedek görseller)
 ├── lib/
 │   ├── main.dart                 # Uygulama girişi, tema, route ve sepet kurulumu
 │   ├── models/product.dart       # Product modeli (fromJson / toJson)
@@ -70,14 +70,16 @@ mini_katalog/
 │   ├── theme/app_theme.dart      # Renkler ve tema
 │   ├── utils/formatters.dart     # Fiyat biçimlendirme
 │   ├── screens/
-│   │   ├── home_screen.dart          # Discover / ürün listesi (GridView)
+│   │   ├── home_screen.dart          # Keşfet / ürün listesi (GridView.builder)
 │   │   ├── product_detail_screen.dart
 │   │   └── cart_screen.dart
 │   └── widgets/                  # Tekrar kullanılabilir bileşenler
 │       ├── product_card.dart, product_image.dart, promo_banner.dart
 │       ├── search_field.dart, category_chips.dart, cart_icon_button.dart
 ├── screenshots/                  # Uygulama ekran görüntüleri
-├── test/app_test.dart            # Model ve sepet birim testleri
+├── test/
+│   ├── app_test.dart             # Model ve sepet birim testleri
+│   └── category_chips_test.dart  # Kategori çipleri widget testi
 └── pubspec.yaml
 ```
 
@@ -91,18 +93,17 @@ mini_katalog/
 | Route Arguments (sayfalar arası veri taşıma) | `home_screen.dart` → `app_routes.dart` → `product_detail_screen.dart` |
 | JSON, model sınıfı, fromJson / toJson | `product.dart`, `product_repository.dart` |
 | ListView.builder | `cart_screen.dart` |
-| GridView ile kart tasarımı | `home_screen.dart`, `product_card.dart` |
-| Image.asset / Image.network | `promo_banner.dart`, `product_image.dart` |
+| GridView ile kart tasarımı | `home_screen.dart` (`GridView.builder`), `product_card.dart` |
+| Image.asset / Image.network | `product_image.dart` (ağ görseli, internet yoksa yerel `placeholder.png`) |
 | Arama ve filtreleme | `home_screen.dart` (`_filter`) |
 | Basit state güncelleme (setState + ChangeNotifier) | `home_screen.dart`, `cart_controller.dart` |
 | Asset yönetimi | `pubspec.yaml`, `assets/` |
 
 ## Ekran Görüntüleri
 
-| Discover | Ürün Detayı | Sepet | Boş Sepet |
+| Keşfet (Ana sayfa) | Ürün Detayı | Sepet | Boş Sepet |
 |---|---|---|---|
 | ![Ana sayfa](screenshots/01_home.png) | ![Ürün detayı](screenshots/02_detail.png) | ![Sepet](screenshots/03_cart.png) | ![Boş sepet](screenshots/04_empty_cart.png) |
 
 ## Veri Kaynakları
-- Banner: https://wantapi.com/assets/banner.png
 - Ürün verileri: https://wantapi.com/products.php
