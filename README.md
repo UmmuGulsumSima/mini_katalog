@@ -1,6 +1,6 @@
-# Mini Katalog Uygulaması
+# Tecnolojiaa Store
 
-Flutter ile geliştirilmiş, ürünleri listeleyen, ürün detayını gösteren ve basit bir sepet simülasyonu içeren **mini e-ticaret katalog** uygulaması. *Flutter Günlük Eğitim* kapsamındaki final projesidir.
+**Tecnolojiaa Store**, Flutter ile geliştirilmiş; ürünleri listeleyen, ürün detayını gösteren ve basit bir sepet simülasyonu içeren mini e-ticaret katalog uygulamasıdır. *Flutter Günlük Eğitim* kapsamındaki final projesidir.
 
 ## Kısa Açıklama
 
