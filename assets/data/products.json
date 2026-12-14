@@ -1,0 +1,212 @@
+{
+  "status": "success",
+  "meta": {
+    "title": "WANTAPI Mock Data",
+    "description": "For educational and testing purposes only.",
+    "copyright": "Product names and trademarks are property of their respective owners. Not affiliated with Apple Inc.",
+    "source": "https://wantapi.com/products.php",
+    "count": 20
+  },
+  "data": [
+    {
+      "id": 1,
+      "name": "iPhone 15 Pro",
+      "tagline": "Titanyum. Güçlü, hafif ve tam bir Pro.",
+      "description": "iPhone 15 Pro, havacılık sınıfı titanyum tasarımıyla daha hafif ve dayanıklı bir gövde sunar. A17 Pro çipi oyunlarda ve günlük kullanımda yüksek performans sağlar. Özelleştirilebilir Eylem düğmesi favori özelliklerinize hızlıca ulaşmanıza yardımcı olur. 48 MP ana kamerası ve telefoto lensleri farklı ışık koşullarında etkileyici fotoğraflar çeker. Parlaklığıyla öne çıkan ekranı, gelişmiş bir akıllı telefon deneyimi sunar.",
+      "price": "$999",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/iphone.png",
+      "specs": { "chip": "A17 Pro", "material": "Titanyum", "camera": "48 MP ana kamera" }
+    },
+    {
+      "id": 2,
+      "name": "iPhone 15",
+      "tagline": "Yeni kamera, yeni tasarım, yepyeni bir deneyim.",
+      "description": "iPhone 15, gövde rengiyle uyumlu arka camı ve kavisli alüminyum çerçevesiyle yenilenen bir tasarıma sahiptir. Dynamic Island bildirimleri ve canlı etkinlikleri kolayca takip etmenizi sağlar. 48 MP ana kamera yüksek çözünürlüklü fotoğraflar çeker; 2 kat telefoto seçeneği ek yakınlaştırma sunar. A16 Bionic çip gelişmiş fotoğraf işleme özelliklerini destekler. USB-C bağlantısı sayesinde Mac veya iPad'inizle aynı kabloyu kullanabilirsiniz.",
+      "price": "$799",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/iphone_pink.png",
+      "specs": { "chip": "A16 Bionic", "material": "Alüminyum", "camera": "48 MP ana kamera" }
+    },
+    {
+      "id": 3,
+      "name": "iPhone 15 Plus",
+      "tagline": "Büyük ekran, uzun pil ömrü.",
+      "description": "iPhone 15 Plus'ın geniş Super Retina XDR ekranı canlı renkler ve ayrıntılı görüntüler sunar. Uzun pil ömrüyle gün boyunca kullanabilirsiniz. A16 Bionic çip uygulamalarda ve oyunlarda akıcı performans sağlar. 48 MP ana kamera, yeni nesil Portre özellikleriyle etkileyici fotoğraflar çekmenize yardımcı olur. Büyük ekranı ve güçlü donanımı bir araya getirir.",
+      "price": "$899",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/iphone_yellow.png",
+      "specs": { "chip": "A16 Bionic", "display": "6,7 inç", "battery": "Gün boyu" }
+    },
+    {
+      "id": 4,
+      "name": "iPhone 14",
+      "tagline": "Her anınıza eşlik eder.",
+      "description": "iPhone 14, güçlü pil ömrü ve dayanıklı yapısıyla günlük kullanım için tasarlanmıştır. Ceramic Shield ön yüzeyi çizilmelere ve darbelere karşı koruma sağlar. Gelişmiş çift kamera sistemi, parlak veya düşük ışıklı ortamlarda fotoğraf çekmenize yardımcı olur. 5 çekirdekli GPU'ya sahip A15 Bionic çip hızlı performans sunar. Düşme Algılama özelliği, acil durumlarda yardım çağrısı yapabilir.",
+      "price": "$699",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/iphone_blue.png",
+      "specs": { "chip": "A15 Bionic", "display": "6,1 inç", "camera": "Çift kamera sistemi" }
+    },
+    {
+      "id": 5,
+      "name": "iPhone SE",
+      "tagline": "Gücünü sevin, fiyatını da.",
+      "description": "iPhone SE, güçlü A15 Bionic çipi cepte taşımaya uygun kompakt bir tasarımla buluşturur. 4,7 inç Retina HD ekranı ve Touch ID özellikli Ana Ekran düğmesiyle tanıdık bir kullanım sunar. Smart HDR 4 ve Deep Fusion destekli kamerası kaliteli fotoğraflar çeker. Dayanıklı camı suya ve toza karşı koruma sağlar. iPhone performansına daha erişilebilir bir seçenekle ulaşın.",
+      "price": "$429",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/iphone_se.png",
+      "specs": { "chip": "A15 Bionic", "display": "4,7 inç", "id": "Touch ID" }
+    },
+    {
+      "id": 6,
+      "name": "MacBook Pro 16\"",
+      "tagline": "Etkileyici güç, dikkat çekici tasarım.",
+      "description": "16 inç MacBook Pro, zorlu iş yükleri için M3 Max çiple yüksek performans sunar. Liquid Retina XDR ekranı HDR içeriklerde 1000 nit sürekli parlaklığa ulaşır. 22 saate kadar pil ömrüyle yoğun projelerde gün boyu çalışabilirsiniz. HDMI, SDXC ve MagSafe 3 dahil çeşitli bağlantı noktalarıyla profesyonel iş akışlarına uyum sağlar.",
+      "price": "$2,499",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/macbook.png",
+      "specs": { "chip": "M3 Max", "display": "Liquid Retina XDR", "battery": "22 saate kadar" }
+    },
+    {
+      "id": 7,
+      "name": "MacBook Pro 14\"",
+      "tagline": "En üst düzeyde profesyonel performans.",
+      "description": "14 inç MacBook Pro, güçlü ve verimli M3 Pro çipiyle profesyonel iş akışlarına hazırdır. Daha büyük modeldeki Liquid Retina XDR ekran deneyimini kompakt bir gövdede sunar. Altı hoparlörlü ses sistemi net ve etkileyici ses üretir. İki harici ekrana kadar destek sunar ve uzun pil ömrüyle video düzenleme ya da müzik prodüksiyonu gibi işlerde yanınızda olur.",
+      "price": "$1,599",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/macbook_silver.png",
+      "specs": { "chip": "M3 Pro", "display": "14,2 inç", "ports": "HDMI, SDXC" }
+    },
+    {
+      "id": 8,
+      "name": "MacBook Air 15\"",
+      "tagline": "Geniş ekran, ince ve hafif tasarım.",
+      "description": "15 inç MacBook Air geniş ekran alanını ince ve hafif bir tasarımla birleştirir. M2 çipi işten eğlenceye farklı görevlerde hızlı ve verimli performans sunar. 15,3 inç Liquid Retina ekran içeriklerinizi rahatça görüntülemenizi sağlar. Fansız tasarımı sessiz çalışır; uzun pil ömrüyle gün boyunca kullanabilirsiniz.",
+      "price": "$1,299",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/macbook_air.png",
+      "specs": { "chip": "M2", "weight": "3,3 lb", "design": "Fansız" }
+    },
+    {
+      "id": 9,
+      "name": "MacBook Air 13\"",
+      "tagline": "Hafifliğini hafife almayın.",
+      "description": "13 inç MacBook Air, kolay taşınabilir gövdesini M2 çipin gücüyle birleştirir. Yenilenen ince alüminyum kasası dayanıklı bir kullanım sunar. 13,6 inç Liquid Retina ekranı bir milyar rengi destekleyerek metinleri net gösterir. 1080p FaceTime HD kamera görüntülü görüşmeler için idealdir. 18 saate kadar pil ömrüyle adaptörünüzü yanınıza almadan çalışabilirsiniz.",
+      "price": "$1,099",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/macbook_starlight.png",
+      "specs": { "chip": "M2", "battery": "18 saate kadar", "display": "13,6 inç" }
+    },
+    {
+      "id": 10,
+      "name": "iMac",
+      "tagline": "Şık tasarımda güçlü performans.",
+      "description": "iMac, M3 çipiyle hızlanan hepsi bir arada masaüstü bilgisayardır. 24 inç 4.5K Retina ekranı 500 nit parlaklık ve bir milyardan fazla renk sunar. İnce tasarımı yedi canlı renk seçeneğiyle her ortama uyum sağlar. 1080p FaceTime HD kamera ve stüdyo kalitesinde mikrofonlar görüntülü görüşmeleri daha etkileyici kılar. Renk uyumlu aksesuarlarıyla görünümünü tamamlar.",
+      "price": "$1,299",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/imac.png",
+      "specs": { "chip": "M3", "display": "24 inç 4.5K Retina", "colors": "7 canlı renk" }
+    },
+    {
+      "id": 11,
+      "name": "iPad Pro 12.9\"",
+      "tagline": "M2 çiple güçlendirildi.",
+      "description": "12,9 inç iPad Pro, M2 çipiyle yüksek performanslı bir tablet deneyimi sunar. Liquid Retina XDR ekranı 1.000.000:1 kontrast oranıyla gerçekçi ayrıntılar gösterir. Apple Pencil'ın üzerine gelme desteği, çizim yapmadan önce işaretinizi önizlemenizi sağlar. Hızlı kablosuz bağlantısıyla güçlü aksesuarlara bağlanır; yaratıcı işler için dizüstü bilgisayarın yerini alabilecek çok yönlü bir seçenektir.",
+      "price": "$1,099",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/ipad.png",
+      "specs": { "chip": "M2", "screen": "XDR", "pencil": "Üzerine gelme desteği" }
+    },
+    {
+      "id": 12,
+      "name": "iPad Air",
+      "tagline": "Hafif, parlak ve güçlü.",
+      "description": "iPad Air, ince ve hafif tasarımını güçlü performansla bir araya getirerek yaratıcılık için çok yönlü bir araç sunar. M1 çipi hızlı çalışır ve gün boyu pil ömrü sağlar. 10,9 inç Liquid Retina ekranı P3 geniş renk yelpazesine ve yansıma önleyici kaplamaya sahiptir. Üst düğmeye yerleştirilen Touch ID ile iPad'inizin kilidini hızlı ve güvenli biçimde açabilirsiniz. Magic Keyboard ile uyumlu yapısı farklı işlere kolayca uyum sağlar.",
+      "price": "$599",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/ipad_air.png",
+      "specs": { "chip": "M1", "display": "10,9 inç", "connectivity": "5G" }
+    },
+    {
+      "id": 13,
+      "name": "iPad Mini",
+      "tagline": "Küçük boyutta büyük güç.",
+      "description": "iPad mini, avucunuza sığan boyutunda tam bir iPad deneyimi sunar. 8,3 inç Liquid Retina ekranı net ve canlı görüntüler sağlar. A15 Bionic çipi yoğun görevleri ve grafik ağırlıklı oyunları rahatça çalıştırır. 12 MP ultra geniş ön kameradaki Kadrajı Ortala özelliği sizi otomatik olarak görüntüde tutar. Hareket hâlindeyken not almak veya kitap okumak için idealdir.",
+      "price": "$499",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/ipad_mini.png",
+      "specs": { "chip": "A15 Bionic", "display": "8,3 inç", "camera": "12 MP geniş açı" }
+    },
+    {
+      "id": 14,
+      "name": "Apple Watch Ultra 2",
+      "tagline": "Sınırları aşan yeni seviye.",
+      "description": "Apple Watch Ultra 2, dayanıklılık sporcuları ve maceraperestler için tasarlanmış sağlam bir akıllı saattir. Hafif titanyum kasası korozyona karşı dayanıklıdır ve safir kristali korur. 3000 nit parlaklığa ulaşan ekranı güçlü güneş ışığında bile okunabilir. Çift frekanslı GPS zorlu ortamlarda konum takibini hassaslaştırır. 36 saate kadar pil ömrüyle uzun etkinliklerde yanınızda olur.",
+      "price": "$799",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/watch.png",
+      "specs": { "case": "Titanyum", "brightness": "3000 nit", "gps": "Hassas çift frekans" }
+    },
+    {
+      "id": 15,
+      "name": "Apple Watch Series 9",
+      "tagline": "Daha akıllı, daha parlak, daha güçlü.",
+      "description": "Apple Watch Series 9, performansını özel S9 SiP çipinden alır. Ekrana dokunmadan saatinizi kullanmanızı sağlayan çift dokunuş hareketini sunar. Önceki nesle göre iki kat parlak ekranı gün ışığında daha rahat okunur. Sağlığınızı daha iyi anlamanıza yardımcı olan gelişmiş sağlık verileri sunar. Apple'ın karbon nötr ürün seçeneği olarak önemli bir dönüm noktasını temsil eder.",
+      "price": "$399",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/watch_series9.png",
+      "specs": { "chip": "S9 SiP", "feature": "Çift dokunuş", "carbon": "Karbon nötr seçenek" }
+    },
+    {
+      "id": 16,
+      "name": "Apple Vision Pro",
+      "tagline": "Mekânsal bilişim dünyasına hoş geldiniz.",
+      "description": "Apple Vision Pro, dijital içerikleri fiziksel çevrenizle bir araya getiren mekânsal bir bilgisayardır. Gözleriniz, elleriniz ve sesinizle kontrol edilen üç boyutlu bir arayüz sunar. İki micro-OLED ekrandaki toplam 23 milyon piksel yüksek çözünürlüklü görüntü sağlar. Mekânsal Ses, sesleri çevrenizden geliyormuş gibi duyurur. Uygulamaları kullanma, eğlence deneyimi ve iletişim kurma biçiminizi değiştirir.",
+      "price": "$3,499",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/vision_pro.png",
+      "specs": { "os": "visionOS", "display": "Micro-OLED", "control": "Göz, el ve ses" }
+    },
+    {
+      "id": 17,
+      "name": "AirPods Pro (2nd Gen)",
+      "tagline": "İhtiyacınıza uyum sağlayan ses.",
+      "description": "AirPods Pro (2. nesil), H2 çipiyle gelişmiş gürültü engelleme ve yüksek kaliteli ses sunar. Adaptif Ses, çevre seslerini azaltırken dikkatinizi gerektiren sesleri öne çıkarır. Aktif Gürültü Engelleme önceki nesle göre iki kata kadar daha etkilidir. USB-C MagSafe Şarj Kutusu'nda Hassas Bul özelliği ve dahili hoparlör bulunur. Kişiselleştirilmiş Mekânsal Ses, dinleme deneyimini kulağınızın yapısına göre ayarlar.",
+      "price": "$249",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/airpods.png",
+      "specs": { "chip": "H2", "audio": "Mekânsal Ses", "case": "USB-C" }
+    },
+    {
+      "id": 18,
+      "name": "AirPods Max",
+      "tagline": "Tüm odağı sese verin.",
+      "description": "AirPods Max, Apple tasarımı dinamik sürücüsüyle yüksek kaliteli ses sunan kulak üstü kulaklıklardır. Aktif Gürültü Engelleme dış sesleri azaltarak dinlediğiniz içeriğe odaklanmanızı sağlar. Örme ağ başlık ve kulak yastıkları rahat kullanım ve iyi bir ses yalıtımı için tasarlanmıştır. H1 çip destekli hesaplamalı ses teknolojisi ve dinamik kafa takibiyle Mekânsal Ses, sesleri çevrenizde konumlandırır.",
+      "price": "$549",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/airpods_max.png",
+      "specs": { "driver": "Dinamik sürücü", "cancellation": "Aktif gürültü engelleme", "materials": "Örme ağ başlık" }
+    },
+    {
+      "id": 19,
+      "name": "HomePod",
+      "tagline": "Derin ve etkileyici ses.",
+      "description": "HomePod, bulunduğu odaya uyum sağlayan yüksek kaliteli ses sunar. Geniş hareket alanlı woofer ve hüzmeleme özellikli tweeter dizisi güçlü baslar ve net tizler üretir. Oda algılama teknolojisi sesi konumuna göre otomatik olarak ayarlar. Apple aygıtlarınızla uyum içinde çalışır ve akıllı ev merkezi olarak kullanılabilir. Dahili Siri günlük işlerinize ve müzik kontrolüne yardımcı olur.",
+      "price": "$299",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/homepod.png",
+      "specs": { "audio": "Hesaplamalı ses", "home": "Akıllı ev merkezi", "sensing": "Oda algılama" }
+    },
+    {
+      "id": 20,
+      "name": "HomePod Mini",
+      "tagline": "Renkli tasarım, güçlü ses.",
+      "description": "HomePod mini, kompakt boyutuna rağmen güçlü bir ses deneyimi sunar. Yalnızca 3,3 inç yüksekliğindedir; az yer kaplarken odayı 360 derece sesle doldurur. iPhone'unuzu hoparlöre yaklaştırarak müziği kolayca aktarabilirsiniz. Evin farklı noktalarına birden fazla HomePod mini yerleştirerek bağlantılı bir ses sistemi kurabilirsiniz. Akıllı evinizi yönetmenize yardımcı olan bir asistan olarak da çalışır.",
+      "price": "$99",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/homepod_mini.png",
+      "specs": { "size": "3,3 inç", "audio": "360 derece", "colors": "5 renk" }
+    }
+  ]
+}

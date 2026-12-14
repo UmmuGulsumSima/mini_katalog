@@ -1,0 +1,12 @@
+# Ekstra paket kullanılmadığı için flutter_lints eklenmedi.
+# Temel analiz kuralları burada tanımlıdır.
+analyzer:
+  language:
+    strict-casts: false
+
+linter:
+  rules:
+    - prefer_const_constructors
+    - prefer_final_fields
+    - avoid_print
+    - use_key_in_widget_constructors
